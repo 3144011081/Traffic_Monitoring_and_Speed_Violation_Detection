@@ -1,0 +1,22 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# Videos
+uploads/
+*.mp4
+*.avi
+*.webm
+
+# Generated results
+violations/
+
+# Reports
+*.pdf
+
+# Models
+*.pt
